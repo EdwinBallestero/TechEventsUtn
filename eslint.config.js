@@ -26,7 +26,7 @@ export default [
       }
     },
     plugins: {
-      react,
+      react: reactPlugin,
       "react-hooks": reactHooks,
       "react-refresh": reactRefresh,
       import: importPlugin
@@ -70,11 +70,7 @@ export default [
       "import/no-unresolved": "error",
       "import/named": "error",
       "import/default": "error",
-      "import/no-duplicates": "warn",
-      files: ["vite.config.js"],
-      rules: {
-        "import/no-unresolved": "off"
-      }
+      "import/no-duplicates": "warn"
     }
   }
 ];

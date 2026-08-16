@@ -7,6 +7,7 @@ import { HomePage } from './pages/HomePage';
 import { EventsPage } from './pages/EventsPage';
 import { EventDetailPage } from './pages/EventDetailPage';
 import { CreateEventPage } from './pages/CreateEventPage';
+import { RegistrationPage } from './pages/Registration/RegistrationPage';
 import NotFoundPage from './pages/NotFoundPage';
 
 createRoot(document.getElementById('root')).render(
@@ -18,6 +19,7 @@ createRoot(document.getElementById('root')).render(
           <Route path="/events" element={<EventsPage />} />
           <Route path="/events/:id" element={<EventDetailPage />} />
           <Route path="/create" element={<CreateEventPage />} />
+          <Route path="/registrations" element={<RegistrationPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>

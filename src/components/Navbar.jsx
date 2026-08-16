@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Sun, Moon, CalendarDays } from "lucide-react";
 
 export function Navbar() {
-    const [darkMode, setDarkMode] = useState(true);
+    const [darkMode, setDarkMode] = useState(false);
     const linkClass = ({ isActive }) =>
         isActive
             ? "text-primary font-semibold"
@@ -41,6 +41,9 @@ export function Navbar() {
                     </NavLink>
                     <NavLink to="/create" className={linkClass}>
                         Crear evento
+                    </NavLink>
+                    <NavLink to="/registrations" className={linkClass}>
+                        Inscripciones
                     </NavLink>
                     <Button
                         variant="outline"
